@@ -6,8 +6,8 @@
 # a Gatekeeper dialog (teraflock/flockd#47). The package installs to
 # /usr/local/bin, which is why this cask asks for your password once.
 cask "tera" do
-  version "0.9.8"
-  sha256 "53556ba59571f9d3d92f749679a89596d8d3c839e9d75c479b0c24c4549b5642"
+  version "0.9.9"
+  sha256 "ccbce59917a50943180eb32f8997c7a69cda185e755e1bbf06e40848bb410c44"
 
   url "https://github.com/teraflock/flockd/releases/download/v#{version}/teraflock_#{version}_darwin_all.pkg"
   name "tera"
