@@ -6,8 +6,8 @@
 # a Gatekeeper dialog (teraflock/flockd#47). The package installs to
 # /usr/local/bin, which is why this cask asks for your password once.
 cask "tera" do
-  version "0.10.0"
-  sha256 "f341c34284ca7333177066504b13e8971402712208de92031aedfb99545c6476"
+  version "0.10.1"
+  sha256 "3f5bf503abae8e39e95f58f68a6fc24b98419670feb3102d644ebdcd75784f1b"
 
   url "https://github.com/teraflock/flockd/releases/download/v#{version}/teraflock_#{version}_darwin_all.pkg"
   name "tera"
@@ -26,9 +26,10 @@ cask "tera" do
             launchctl: "dev.teraflock.flockd"
 
   caveats <<~EOS
-    To join the mesh you need an invite from teraflock.ai — then:
-      tera login      # connects this Mac: asks for a code from app.teraflock.com/connect
-      tera up         # installs and starts the background service
-      tera dashboard  # watch it earn
+    Get a claim code at https://app.teraflock.com/connect
+    (or use the code on your invite page), then:
+      tera login --claim-code <code>   # claim this Mac
+      tera up                          # install and start the background service
+      tera dashboard                   # watch it earn
   EOS
 end
